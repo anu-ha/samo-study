@@ -35,3 +35,4 @@ for i, char in enumerate(IP):
                 print('Invalid IPv4')
         
         position = ''
+# parsing IP
